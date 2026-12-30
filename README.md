@@ -5,7 +5,7 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 2 | 1 | 1 | 0 |
+| 3 | 1 | 2 | 0 |
 
 ## Activity
 
@@ -15,23 +15,27 @@ Contains topicwise list of solved problems.
 
 | Date | Problems |
 | --- | ---: |
-| 2026-12-30 | 2 |
+| 2026-12-30 | 3 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Sliding Window | 2 | 100% |
-| Array | 1 | 50% |
-| Hash Table | 1 | 50% |
-| String | 1 | 50% |
+| Sliding Window | 3 | 100% |
+| Array | 2 | 67% |
+| Binary Search | 1 | 33% |
+| Hash Table | 1 | 33% |
+| Prefix Sum | 1 | 33% |
+| String | 1 | 33% |
 
 ## Topics
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 1 |
+| [Array](Topics/array/) | 2 |
+| [Binary Search](Topics/binary-search/) | 1 |
 | [Hash Table](Topics/hash-table/) | 1 |
-| [Sliding Window](Topics/sliding-window/) | 2 |
+| [Prefix Sum](Topics/prefix-sum/) | 1 |
+| [Sliding Window](Topics/sliding-window/) | 3 |
 | [String](Topics/string/) | 1 |
 <!---LeetHub Summary End-->
