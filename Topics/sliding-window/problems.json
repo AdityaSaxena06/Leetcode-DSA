@@ -5,7 +5,7 @@
     "name": "Sliding Window",
     "tagId": "55821"
   },
-  "updatedAt": "2026-12-30T06:56:44.348Z",
+  "updatedAt": "2026-12-30T07:18:18.270Z",
   "problems": [
     {
       "frontendId": "3",
@@ -43,7 +43,7 @@
           "filename": "0030-substring-with-concatenation-of-all-words.java",
           "path": "0030-substring-with-concatenation-of-all-words/0030-substring-with-concatenation-of-all-words.java",
           "sha": "6d000d8c2dba0d87c3f309235ae196c98ca54810",
-          "lastSyncedAt": "2026-12-30T06:56:44.348Z"
+          "lastSyncedAt": "2026-12-30T07:18:18.270Z"
         }
       ]
     },
