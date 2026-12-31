@@ -5,7 +5,7 @@
     "name": "Prefix Sum",
     "tagId": "61068"
   },
-  "updatedAt": "2026-12-31T05:21:59.884Z",
+  "updatedAt": "2026-12-31T05:22:37.132Z",
   "problems": [
     {
       "frontendId": "209",
@@ -44,6 +44,26 @@
           "path": "0238-product-of-array-except-self/0238-product-of-array-except-self.java",
           "sha": "8ab6c21660a8e96ab8518d0fd6e8f00bc742be5b",
           "lastSyncedAt": "2026-12-31T05:21:59.884Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1732",
+      "title": "Find the Highest Altitude",
+      "slug": "find-the-highest-altitude",
+      "problemName": "1732-find-the-highest-altitude",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/find-the-highest-altitude/",
+      "folderPath": "1732-find-the-highest-altitude/",
+      "readmePath": "1732-find-the-highest-altitude/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1732-find-the-highest-altitude.java",
+          "path": "1732-find-the-highest-altitude/1732-find-the-highest-altitude.java",
+          "sha": "65186473e733659785ff4d1774307cc27f3e35b0",
+          "lastSyncedAt": "2026-12-31T05:22:37.132Z"
         }
       ]
     }
