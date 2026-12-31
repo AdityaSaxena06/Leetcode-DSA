@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-31T05:27:40.371Z",
+  "updatedAt": "2026-12-31T07:06:16.306Z",
   "problems": [
     {
       "frontendId": "66",
@@ -164,6 +164,26 @@
           "path": "0342-power-of-four/0342-power-of-four.java",
           "sha": "aff55325373b5e81c3f672cfa158585d3b51a3f8",
           "lastSyncedAt": "2026-12-31T05:26:35.134Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "400",
+      "title": "Nth Digit",
+      "slug": "nth-digit",
+      "problemName": "0400-nth-digit",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/nth-digit/",
+      "folderPath": "0400-nth-digit/",
+      "readmePath": "0400-nth-digit/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0400-nth-digit.java",
+          "path": "0400-nth-digit/0400-nth-digit.java",
+          "sha": "d9f95957990a5b35c976b8c2f20dd0f665c36529",
+          "lastSyncedAt": "2026-12-31T07:06:16.306Z"
         }
       ]
     },
