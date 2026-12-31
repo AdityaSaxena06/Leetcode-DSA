@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-31T05:22:37.132Z",
+  "updatedAt": "2026-12-31T05:22:51.103Z",
   "problems": [
     {
       "frontendId": "42",
@@ -184,6 +184,26 @@
           "path": "1920-build-array-from-permutation/1920-build-array-from-permutation.java",
           "sha": "6ceacbbe58a50dca060efc6fac1e0ea430449340",
           "lastSyncedAt": "2026-12-31T05:21:01.560Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1991",
+      "title": "Find the Middle Index in Array",
+      "slug": "find-the-middle-index-in-array",
+      "problemName": "1991-find-the-middle-index-in-array",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/find-the-middle-index-in-array/",
+      "folderPath": "1991-find-the-middle-index-in-array/",
+      "readmePath": "1991-find-the-middle-index-in-array/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1991-find-the-middle-index-in-array.java",
+          "path": "1991-find-the-middle-index-in-array/1991-find-the-middle-index-in-array.java",
+          "sha": "c6cbd52273fb2d45195cd1e3960143d7bd904fb3",
+          "lastSyncedAt": "2026-12-31T05:22:51.103Z"
         }
       ]
     }
