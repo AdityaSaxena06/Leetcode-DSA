@@ -5,7 +5,7 @@
     "name": "Sliding Window",
     "tagId": "55821"
   },
-  "updatedAt": "2026-12-31T05:19:04.560Z",
+  "updatedAt": "2026-12-31T05:19:39.910Z",
   "problems": [
     {
       "frontendId": "3",
@@ -63,7 +63,7 @@
           "filename": "0209-minimum-size-subarray-sum.java",
           "path": "0209-minimum-size-subarray-sum/0209-minimum-size-subarray-sum.java",
           "sha": "429f3e6cba4c115dc204d8ab04839874d9d6458b",
-          "lastSyncedAt": "2026-12-30T06:01:36.101Z"
+          "lastSyncedAt": "2026-12-31T05:19:39.910Z"
         }
       ]
     },
