@@ -5,7 +5,7 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 33 | 21 | 8 | 4 |
+| 34 | 21 | 9 | 4 |
 
 ## Activity
 
@@ -27,20 +27,20 @@ Contains topicwise list of solved problems.
 | 2026-10-27 | 1 |
 | 2026-12-28 | 1 |
 | 2026-12-30 | 5 |
-| 2026-12-31 | 3 |
+| 2026-12-31 | 4 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 19 | 58% |
-| Math | 11 | 33% |
+| Array | 19 | 56% |
+| Math | 12 | 35% |
 | Hash Table | 7 | 21% |
 | Two Pointers | 7 | 21% |
 | Prefix Sum | 6 | 18% |
 | String | 6 | 18% |
+| Binary Search | 5 | 15% |
 | Sliding Window | 5 | 15% |
-| Binary Search | 4 | 12% |
 | Bit Manipulation | 3 | 9% |
 | Recursion | 3 | 9% |
 
@@ -51,7 +51,7 @@ Contains topicwise list of solved problems.
 | [Algorithm X](Topics/algorithm-x/) | 2 |
 | [Array](Topics/array/) | 19 |
 | [Backtracking](Topics/backtracking/) | 2 |
-| [Binary Search](Topics/binary-search/) | 4 |
+| [Binary Search](Topics/binary-search/) | 5 |
 | [Bit Manipulation](Topics/bit-manipulation/) | 3 |
 | [Bubble Sort](Topics/bubble-sort/) | 1 |
 | [Counting](Topics/counting/) | 1 |
@@ -60,7 +60,7 @@ Contains topicwise list of solved problems.
 | [Dynamic Programming](Topics/dynamic-programming/) | 2 |
 | [Floyd's Cycle Finding Algorithm](Topics/floyds-cycle-finding-algorithm/) | 1 |
 | [Hash Table](Topics/hash-table/) | 7 |
-| [Math](Topics/math/) | 11 |
+| [Math](Topics/math/) | 12 |
 | [Matrix](Topics/matrix/) | 1 |
 | [Monotonic Stack](Topics/monotonic-stack/) | 1 |
 | [Number Theory](Topics/number-theory/) | 1 |
