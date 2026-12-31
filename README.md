@@ -5,13 +5,13 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 30 | 20 | 8 | 2 |
+| 31 | 20 | 8 | 3 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 0 days | 2 days | 12 |
+| 2 days | 2 days | 13 |
 
 | Date | Problems |
 | --- | ---: |
@@ -27,18 +27,19 @@ Contains topicwise list of solved problems.
 | 2026-10-27 | 1 |
 | 2026-12-28 | 1 |
 | 2026-12-30 | 5 |
+| 2026-12-31 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 17 | 57% |
-| Math | 11 | 37% |
+| Array | 18 | 58% |
+| Math | 11 | 35% |
 | Two Pointers | 7 | 23% |
-| Prefix Sum | 6 | 20% |
-| Hash Table | 5 | 17% |
-| Sliding Window | 5 | 17% |
-| String | 5 | 17% |
+| Prefix Sum | 6 | 19% |
+| Hash Table | 5 | 16% |
+| Sliding Window | 5 | 16% |
+| String | 5 | 16% |
 | Binary Search | 4 | 13% |
 | Bit Manipulation | 3 | 10% |
 | Recursion | 3 | 10% |
@@ -47,7 +48,9 @@ Contains topicwise list of solved problems.
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 17 |
+| [Algorithm X](Topics/algorithm-x/) | 1 |
+| [Array](Topics/array/) | 18 |
+| [Backtracking](Topics/backtracking/) | 1 |
 | [Binary Search](Topics/binary-search/) | 4 |
 | [Bit Manipulation](Topics/bit-manipulation/) | 3 |
 | [Bubble Sort](Topics/bubble-sort/) | 1 |
