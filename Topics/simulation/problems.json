@@ -5,8 +5,28 @@
     "name": "Simulation",
     "tagId": "61055"
   },
-  "updatedAt": "2026-12-31T05:21:01.560Z",
+  "updatedAt": "2026-12-31T05:26:13.979Z",
   "problems": [
+    {
+      "frontendId": "258",
+      "title": "Add Digits",
+      "slug": "add-digits",
+      "problemName": "0258-add-digits",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/add-digits/",
+      "folderPath": "0258-add-digits/",
+      "readmePath": "0258-add-digits/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0258-add-digits.java",
+          "path": "0258-add-digits/0258-add-digits.java",
+          "sha": "593cb6eb585a03bcc8c0ad1c070a62e8a487fd26",
+          "lastSyncedAt": "2026-12-31T05:26:13.979Z"
+        }
+      ]
+    },
     {
       "frontendId": "1920",
       "title": "Build Array from Permutation",
