@@ -5,7 +5,7 @@
     "name": "Math",
     "tagId": "8"
   },
-  "updatedAt": "2026-12-31T05:26:13.979Z",
+  "updatedAt": "2026-12-31T05:26:28.118Z",
   "problems": [
     {
       "frontendId": "66",
@@ -64,6 +64,26 @@
           "path": "0268-missing-number/0268-missing-number.java",
           "sha": "79eceda6bd56cf5cd552145ab7528383745b4c3f",
           "lastSyncedAt": "2026-12-31T05:25:38.080Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1523",
+      "title": "Count Odd Numbers in an Interval Range",
+      "slug": "count-odd-numbers-in-an-interval-range",
+      "problemName": "1523-count-odd-numbers-in-an-interval-range",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/count-odd-numbers-in-an-interval-range/",
+      "folderPath": "1523-count-odd-numbers-in-an-interval-range/",
+      "readmePath": "1523-count-odd-numbers-in-an-interval-range/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "1523-count-odd-numbers-in-an-interval-range.java",
+          "path": "1523-count-odd-numbers-in-an-interval-range/1523-count-odd-numbers-in-an-interval-range.java",
+          "sha": "ddf125969cf690bd2689b9ec998add3d040af83e",
+          "lastSyncedAt": "2026-12-31T05:26:28.118Z"
         }
       ]
     },
