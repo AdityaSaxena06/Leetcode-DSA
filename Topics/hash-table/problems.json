@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-31T05:25:38.080Z",
+  "updatedAt": "2026-12-31T05:27:20.839Z",
   "problems": [
     {
       "frontendId": "3",
@@ -44,6 +44,26 @@
           "path": "0030-substring-with-concatenation-of-all-words/0030-substring-with-concatenation-of-all-words.java",
           "sha": "6d000d8c2dba0d87c3f309235ae196c98ca54810",
           "lastSyncedAt": "2026-12-31T05:17:11.495Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "202",
+      "title": "Happy Number",
+      "slug": "happy-number",
+      "problemName": "0202-happy-number",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/happy-number/",
+      "folderPath": "0202-happy-number/",
+      "readmePath": "0202-happy-number/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0202-happy-number.java",
+          "path": "0202-happy-number/0202-happy-number.java",
+          "sha": "205760a7b2736568c4d2ee2d8c76ce399b8a19bc",
+          "lastSyncedAt": "2026-12-31T05:27:20.839Z"
         }
       ]
     },
