@@ -5,7 +5,7 @@
     "name": "Binary Search",
     "tagId": "11"
   },
-  "updatedAt": "2026-12-31T05:25:38.080Z",
+  "updatedAt": "2026-12-31T07:06:16.306Z",
   "problems": [
     {
       "frontendId": "167",
@@ -64,6 +64,26 @@
           "path": "0268-missing-number/0268-missing-number.java",
           "sha": "79eceda6bd56cf5cd552145ab7528383745b4c3f",
           "lastSyncedAt": "2026-12-31T05:25:38.080Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "400",
+      "title": "Nth Digit",
+      "slug": "nth-digit",
+      "problemName": "0400-nth-digit",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/nth-digit/",
+      "folderPath": "0400-nth-digit/",
+      "readmePath": "0400-nth-digit/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0400-nth-digit.java",
+          "path": "0400-nth-digit/0400-nth-digit.java",
+          "sha": "d9f95957990a5b35c976b8c2f20dd0f665c36529",
+          "lastSyncedAt": "2026-12-31T07:06:16.306Z"
         }
       ]
     },
