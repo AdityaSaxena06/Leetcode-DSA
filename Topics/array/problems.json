@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-31T05:24:19.590Z",
+  "updatedAt": "2026-12-31T05:25:15.841Z",
   "problems": [
     {
       "frontendId": "42",
@@ -204,6 +204,26 @@
           "path": "0724-find-pivot-index/0724-find-pivot-index.java",
           "sha": "42ea8f4f553a10e2ae639e5956d5c88991133b0f",
           "lastSyncedAt": "2026-12-31T05:23:09.148Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "905",
+      "title": "Sort Array By Parity",
+      "slug": "sort-array-by-parity",
+      "problemName": "0905-sort-array-by-parity",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/sort-array-by-parity/",
+      "folderPath": "0905-sort-array-by-parity/",
+      "readmePath": "0905-sort-array-by-parity/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0905-sort-array-by-parity.java",
+          "path": "0905-sort-array-by-parity/0905-sort-array-by-parity.java",
+          "sha": "60d69bc05faa56ed6e33f8ab3207f3b825cbb717",
+          "lastSyncedAt": "2026-12-31T05:25:15.841Z"
         }
       ]
     },
