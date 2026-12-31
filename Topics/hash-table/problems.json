@@ -5,7 +5,7 @@
     "name": "Hash Table",
     "tagId": "6"
   },
-  "updatedAt": "2026-12-31T05:17:11.495Z",
+  "updatedAt": "2026-12-31T05:19:04.560Z",
   "problems": [
     {
       "frontendId": "3",
@@ -63,7 +63,7 @@
           "filename": "0567-permutation-in-string.java",
           "path": "0567-permutation-in-string/0567-permutation-in-string.java",
           "sha": "30633bc3029b4363463a3d8592fc8ff978191268",
-          "lastSyncedAt": "2026-12-30T06:12:02.252Z"
+          "lastSyncedAt": "2026-12-31T05:19:04.560Z"
         }
       ]
     }
