@@ -5,7 +5,7 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 31 | 20 | 8 | 3 |
+| 32 | 20 | 8 | 4 |
 
 ## Activity
 
@@ -27,38 +27,40 @@ Contains topicwise list of solved problems.
 | 2026-10-27 | 1 |
 | 2026-12-28 | 1 |
 | 2026-12-30 | 5 |
-| 2026-12-31 | 1 |
+| 2026-12-31 | 2 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 18 | 58% |
-| Math | 11 | 35% |
-| Two Pointers | 7 | 23% |
+| Array | 19 | 59% |
+| Math | 11 | 34% |
+| Two Pointers | 7 | 22% |
+| Hash Table | 6 | 19% |
 | Prefix Sum | 6 | 19% |
-| Hash Table | 5 | 16% |
 | Sliding Window | 5 | 16% |
 | String | 5 | 16% |
 | Binary Search | 4 | 13% |
-| Bit Manipulation | 3 | 10% |
-| Recursion | 3 | 10% |
+| Bit Manipulation | 3 | 9% |
+| Recursion | 3 | 9% |
 
 ## Topics
 
 | Topic | Problems |
 | --- | ---: |
-| [Algorithm X](Topics/algorithm-x/) | 1 |
-| [Array](Topics/array/) | 18 |
-| [Backtracking](Topics/backtracking/) | 1 |
+| [Algorithm X](Topics/algorithm-x/) | 2 |
+| [Array](Topics/array/) | 19 |
+| [Backtracking](Topics/backtracking/) | 2 |
 | [Binary Search](Topics/binary-search/) | 4 |
 | [Bit Manipulation](Topics/bit-manipulation/) | 3 |
 | [Bubble Sort](Topics/bubble-sort/) | 1 |
+| [Dancing Links](Topics/dancing-links/) | 1 |
 | [Divide and Conquer](Topics/divide-and-conquer/) | 1 |
 | [Dynamic Programming](Topics/dynamic-programming/) | 2 |
 | [Floyd's Cycle Finding Algorithm](Topics/floyds-cycle-finding-algorithm/) | 1 |
-| [Hash Table](Topics/hash-table/) | 5 |
+| [Hash Table](Topics/hash-table/) | 6 |
 | [Math](Topics/math/) | 11 |
+| [Matrix](Topics/matrix/) | 1 |
 | [Monotonic Stack](Topics/monotonic-stack/) | 1 |
 | [Number Theory](Topics/number-theory/) | 1 |
 | [Prefix Sum](Topics/prefix-sum/) | 6 |
