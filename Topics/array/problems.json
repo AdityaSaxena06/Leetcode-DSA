@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-31T05:25:38.080Z",
+  "updatedAt": "2026-12-31T05:26:00.636Z",
   "problems": [
     {
       "frontendId": "42",
@@ -324,6 +324,26 @@
           "path": "1991-find-the-middle-index-in-array/1991-find-the-middle-index-in-array.java",
           "sha": "c6cbd52273fb2d45195cd1e3960143d7bd904fb3",
           "lastSyncedAt": "2026-12-31T05:22:51.103Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "3875",
+      "title": "Construct Uniform Parity Array I",
+      "slug": "construct-uniform-parity-array-i",
+      "problemName": "3875-construct-uniform-parity-array-i",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/construct-uniform-parity-array-i/",
+      "folderPath": "3875-construct-uniform-parity-array-i/",
+      "readmePath": "3875-construct-uniform-parity-array-i/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "3875-construct-uniform-parity-array-i.java",
+          "path": "3875-construct-uniform-parity-array-i/3875-construct-uniform-parity-array-i.java",
+          "sha": "f7789536fc0961a3b27b1447cb0025ba6551f195",
+          "lastSyncedAt": "2026-12-31T05:26:00.636Z"
         }
       ]
     }
