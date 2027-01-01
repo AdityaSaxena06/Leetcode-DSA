@@ -5,7 +5,7 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 37 | 22 | 10 | 5 |
+| 38 | 22 | 11 | 5 |
 
 ## Activity
 
@@ -28,20 +28,20 @@ Contains topicwise list of solved problems.
 | 2026-12-28 | 1 |
 | 2026-12-30 | 5 |
 | 2026-12-31 | 4 |
-| 2027-01-01 | 3 |
+| 2027-01-01 | 4 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 20 | 54% |
+| Array | 21 | 55% |
 | Math | 12 | 32% |
-| Two Pointers | 8 | 22% |
-| Binary Search | 7 | 19% |
-| Hash Table | 7 | 19% |
+| Binary Search | 8 | 21% |
+| Two Pointers | 8 | 21% |
+| Hash Table | 7 | 18% |
 | Prefix Sum | 6 | 16% |
 | String | 6 | 16% |
-| Sliding Window | 5 | 14% |
+| Sliding Window | 5 | 13% |
 | Sorting | 4 | 11% |
 | Bit Manipulation | 3 | 8% |
 
@@ -50,9 +50,9 @@ Contains topicwise list of solved problems.
 | Topic | Problems |
 | --- | ---: |
 | [Algorithm X](Topics/algorithm-x/) | 2 |
-| [Array](Topics/array/) | 20 |
+| [Array](Topics/array/) | 21 |
 | [Backtracking](Topics/backtracking/) | 2 |
-| [Binary Search](Topics/binary-search/) | 7 |
+| [Binary Search](Topics/binary-search/) | 8 |
 | [Bit Manipulation](Topics/bit-manipulation/) | 3 |
 | [Bubble Sort](Topics/bubble-sort/) | 1 |
 | [Counting](Topics/counting/) | 1 |
@@ -66,15 +66,16 @@ Contains topicwise list of solved problems.
 | [Longest Increasing Subsequence](Topics/longest-increasing-subsequence/) | 1 |
 | [Math](Topics/math/) | 12 |
 | [Matrix](Topics/matrix/) | 1 |
-| [Monotonic Stack](Topics/monotonic-stack/) | 1 |
+| [Monotonic Stack](Topics/monotonic-stack/) | 2 |
 | [Number Theory](Topics/number-theory/) | 1 |
+| [Ordered Set](Topics/ordered-set/) | 1 |
 | [Prefix Sum](Topics/prefix-sum/) | 6 |
 | [Quicksort](Topics/quicksort/) | 1 |
 | [Recursion](Topics/recursion/) | 3 |
 | [Simulation](Topics/simulation/) | 2 |
 | [Sliding Window](Topics/sliding-window/) | 5 |
 | [Sorting](Topics/sorting/) | 4 |
-| [Stack](Topics/stack/) | 1 |
+| [Stack](Topics/stack/) | 2 |
 | [String](Topics/string/) | 6 |
 | [Two Pointers](Topics/two-pointers/) | 8 |
 <!---LeetHub Summary End-->
