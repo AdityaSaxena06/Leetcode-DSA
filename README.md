@@ -5,7 +5,7 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 36 | 22 | 9 | 5 |
+| 37 | 22 | 10 | 5 |
 
 ## Activity
 
@@ -28,19 +28,19 @@ Contains topicwise list of solved problems.
 | 2026-12-28 | 1 |
 | 2026-12-30 | 5 |
 | 2026-12-31 | 4 |
-| 2027-01-01 | 2 |
+| 2027-01-01 | 3 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 20 | 56% |
-| Math | 12 | 33% |
+| Array | 20 | 54% |
+| Math | 12 | 32% |
+| Two Pointers | 8 | 22% |
 | Binary Search | 7 | 19% |
 | Hash Table | 7 | 19% |
-| Two Pointers | 7 | 19% |
-| Prefix Sum | 6 | 17% |
-| String | 6 | 17% |
+| Prefix Sum | 6 | 16% |
+| String | 6 | 16% |
 | Sliding Window | 5 | 14% |
 | Sorting | 4 | 11% |
 | Bit Manipulation | 3 | 8% |
@@ -62,6 +62,7 @@ Contains topicwise list of solved problems.
 | [Floyd's Cycle Finding Algorithm](Topics/floyds-cycle-finding-algorithm/) | 1 |
 | [Hash Table](Topics/hash-table/) | 7 |
 | [Interactive](Topics/interactive/) | 1 |
+| [Linked List](Topics/linked-list/) | 1 |
 | [Longest Increasing Subsequence](Topics/longest-increasing-subsequence/) | 1 |
 | [Math](Topics/math/) | 12 |
 | [Matrix](Topics/matrix/) | 1 |
@@ -75,5 +76,5 @@ Contains topicwise list of solved problems.
 | [Sorting](Topics/sorting/) | 4 |
 | [Stack](Topics/stack/) | 1 |
 | [String](Topics/string/) | 6 |
-| [Two Pointers](Topics/two-pointers/) | 7 |
+| [Two Pointers](Topics/two-pointers/) | 8 |
 <!---LeetHub Summary End-->
