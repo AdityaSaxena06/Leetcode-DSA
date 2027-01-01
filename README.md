@@ -5,7 +5,7 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 38 | 22 | 11 | 5 |
+| 39 | 23 | 11 | 5 |
 
 ## Activity
 
@@ -28,21 +28,21 @@ Contains topicwise list of solved problems.
 | 2026-12-28 | 1 |
 | 2026-12-30 | 5 |
 | 2026-12-31 | 4 |
-| 2027-01-01 | 4 |
+| 2027-01-01 | 5 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 21 | 55% |
-| Math | 12 | 32% |
+| Array | 21 | 54% |
+| Math | 13 | 33% |
 | Binary Search | 8 | 21% |
 | Two Pointers | 8 | 21% |
 | Hash Table | 7 | 18% |
-| Prefix Sum | 6 | 16% |
-| String | 6 | 16% |
+| Prefix Sum | 6 | 15% |
+| String | 6 | 15% |
 | Sliding Window | 5 | 13% |
-| Sorting | 4 | 11% |
+| Sorting | 4 | 10% |
 | Bit Manipulation | 3 | 8% |
 
 ## Topics
@@ -64,7 +64,7 @@ Contains topicwise list of solved problems.
 | [Interactive](Topics/interactive/) | 1 |
 | [Linked List](Topics/linked-list/) | 1 |
 | [Longest Increasing Subsequence](Topics/longest-increasing-subsequence/) | 1 |
-| [Math](Topics/math/) | 12 |
+| [Math](Topics/math/) | 13 |
 | [Matrix](Topics/matrix/) | 1 |
 | [Monotonic Stack](Topics/monotonic-stack/) | 2 |
 | [Number Theory](Topics/number-theory/) | 1 |
