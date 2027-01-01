@@ -5,7 +5,7 @@
     "name": "Binary Search",
     "tagId": "11"
   },
-  "updatedAt": "2027-01-01T06:18:21.811Z",
+  "updatedAt": "2027-01-01T06:46:47.874Z",
   "problems": [
     {
       "frontendId": "167",
@@ -124,6 +124,26 @@
           "path": "0400-nth-digit/0400-nth-digit.java",
           "sha": "d9f95957990a5b35c976b8c2f20dd0f665c36529",
           "lastSyncedAt": "2026-12-31T07:06:16.306Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "456",
+      "title": "132 Pattern",
+      "slug": "132-pattern",
+      "problemName": "0456-132-pattern",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/132-pattern/",
+      "folderPath": "0456-132-pattern/",
+      "readmePath": "0456-132-pattern/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0456-132-pattern.java",
+          "path": "0456-132-pattern/0456-132-pattern.java",
+          "sha": "43fe9e4c744ab671f32bb06942738648275dc7db",
+          "lastSyncedAt": "2027-01-01T06:46:47.874Z"
         }
       ]
     },
