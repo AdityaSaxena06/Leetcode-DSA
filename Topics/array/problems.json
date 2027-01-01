@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-12-31T06:47:38.421Z",
+  "updatedAt": "2027-01-01T06:18:21.811Z",
   "problems": [
     {
       "frontendId": "37",
@@ -204,6 +204,26 @@
           "path": "0268-missing-number/0268-missing-number.java",
           "sha": "79eceda6bd56cf5cd552145ab7528383745b4c3f",
           "lastSyncedAt": "2026-12-31T05:25:38.080Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "354",
+      "title": "Russian Doll Envelopes",
+      "slug": "russian-doll-envelopes",
+      "problemName": "0354-russian-doll-envelopes",
+      "difficulty": "Hard",
+      "leetcodeUrl": "https://leetcode.com/problems/russian-doll-envelopes/",
+      "folderPath": "0354-russian-doll-envelopes/",
+      "readmePath": "0354-russian-doll-envelopes/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0354-russian-doll-envelopes.java",
+          "path": "0354-russian-doll-envelopes/0354-russian-doll-envelopes.java",
+          "sha": "1a3409b3fd158d78aea500987a4d4b0f0d1cb194",
+          "lastSyncedAt": "2027-01-01T06:18:21.811Z"
         }
       ]
     },
