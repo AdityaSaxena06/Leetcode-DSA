@@ -5,7 +5,7 @@
     "name": "Monotonic Stack",
     "tagId": "61054"
   },
-  "updatedAt": "2026-12-31T05:17:50.341Z",
+  "updatedAt": "2027-01-01T06:46:47.874Z",
   "problems": [
     {
       "frontendId": "42",
@@ -24,6 +24,26 @@
           "path": "0042-trapping-rain-water/0042-trapping-rain-water.java",
           "sha": "569d7989bb1554b51884cc39709b6257f0517fd5",
           "lastSyncedAt": "2026-12-31T05:17:50.341Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "456",
+      "title": "132 Pattern",
+      "slug": "132-pattern",
+      "problemName": "0456-132-pattern",
+      "difficulty": "Medium",
+      "leetcodeUrl": "https://leetcode.com/problems/132-pattern/",
+      "folderPath": "0456-132-pattern/",
+      "readmePath": "0456-132-pattern/README.md",
+      "solutions": [
+        {
+          "language": "Java",
+          "extension": ".java",
+          "filename": "0456-132-pattern.java",
+          "path": "0456-132-pattern/0456-132-pattern.java",
+          "sha": "43fe9e4c744ab671f32bb06942738648275dc7db",
+          "lastSyncedAt": "2027-01-01T06:46:47.874Z"
         }
       ]
     }
