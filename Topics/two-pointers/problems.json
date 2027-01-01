@@ -5,7 +5,7 @@
     "name": "Two Pointers",
     "tagId": "9"
   },
-  "updatedAt": "2027-01-01T06:25:38.712Z",
+  "updatedAt": "2027-01-01T06:30:58.730Z",
   "problems": [
     {
       "frontendId": "19",
@@ -24,6 +24,14 @@
           "path": "0019-remove-nth-node-from-end-of-list/0019-remove-nth-node-from-end-of-list.java",
           "sha": "23ce02c86fe8bf8850798c751ef32d552a081c9e",
           "lastSyncedAt": "2027-01-01T06:25:38.712Z"
+        },
+        {
+          "language": "Python",
+          "extension": ".py",
+          "filename": "0019-remove-nth-node-from-end-of-list.py",
+          "path": "0019-remove-nth-node-from-end-of-list/0019-remove-nth-node-from-end-of-list.py",
+          "sha": "1be73cc4bfd2d588573c9cc7ee96bbd5ab80556b",
+          "lastSyncedAt": "2027-01-01T06:30:58.730Z"
         }
       ]
     },
